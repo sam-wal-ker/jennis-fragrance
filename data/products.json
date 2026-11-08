@@ -1,47 +1,47 @@
 [
   {
     "slug": "mini-fragrance-spray-collection-2000",
-    "name": "Mini Fragrance Spray Collection",
-    "category": "Mini Fragrances",
+    "name": "Fresh Oh Air Freshener",
+    "category": "Air Fresheners",
     "price": 2000,
     "image": "/products/mini-fragrance-spray-collection-2000.jpg",
     "sourceFile": "2k.jpeg"
   },
   {
     "slug": "colourful-body-spray-collection-4000",
-    "name": "Colourful Body Spray Collection",
-    "category": "Body Spray",
+    "name": "Storm Elixir Body Spray",
+    "category": "Body Sprays",
     "price": 4000,
     "image": "/products/colourful-body-spray-collection-4000.jpg",
     "sourceFile": "4k.jpeg"
   },
   {
     "slug": "royal-perfume-gift-set-5000",
-    "name": "Royal Perfume Gift Set",
-    "category": "Gift Set",
+    "name": "Hannahs Secret",
+    "category": "Perfumes",
     "price": 5000,
     "image": "/products/royal-perfume-gift-set-5000.jpg",
     "sourceFile": "5k.jpeg"
   },
   {
     "slug": "mini-perfume-bottle-display-6000",
-    "name": "Mini Perfume Bottle Display",
-    "category": "Mini Fragrances",
+    "name": "Mini Perfumes",
+    "category": "Perfumes",
     "price": 6000,
     "image": "/products/mini-perfume-bottle-display-6000.jpg",
     "sourceFile": "6k.jpeg"
   },
   {
     "slug": "pocket-perfume-collection-7000",
-    "name": "Pocket Perfume Collection",
-    "category": "Pocket Perfumes",
+    "name": "Home Diffuser",
+    "category": "Diffusers",
     "price": 7000,
     "image": "/products/pocket-perfume-collection-7000.jpg",
     "sourceFile": "7k.jpeg"
   },
   {
     "slug": "body-mist-spray-collection-12000",
-    "name": "Body Mist Spray Collection",
+    "name": "Body Mist",
     "category": "Body Mist",
     "price": 12000,
     "image": "/products/body-mist-spray-collection-12000.jpg",
@@ -49,63 +49,63 @@
   },
   {
     "slug": "four-piece-perfume-gift-set-14000",
-    "name": "Four-Piece Perfume Gift Set",
-    "category": "Gift Set",
+    "name": "Khamrah Set",
+    "category": "Gift Sets",
     "price": 14000,
     "image": "/products/four-piece-perfume-gift-set-14000.jpg",
     "sourceFile": "14k.jpeg"
   },
   {
     "slug": "gold-bottle-fragrance-17000",
-    "name": "Gold Bottle Fragrance",
-    "category": "Perfume",
+    "name": "Lamsat Harir Gold",
+    "category": "Perfumes",
     "price": 17000,
     "image": "/products/gold-bottle-fragrance-17000.jpg",
     "sourceFile": "17k.jpeg"
   },
   {
     "slug": "luxury-two-piece-fragrance-set-18000",
-    "name": "Luxury Two-Piece Fragrance Set",
-    "category": "Gift Set",
+    "name": "Oud Al Layl",
+    "category": "Perfumes",
     "price": 18000,
     "image": "/products/luxury-two-piece-fragrance-set-18000.jpg",
     "sourceFile": "18k.jpeg"
   },
   {
     "slug": "white-pure-fragrance-19000",
-    "name": "White Pure Fragrance",
-    "category": "Perfume",
+    "name": "Mousuf Brown",
+    "category": "Perfumes",
     "price": 19000,
     "image": "/products/white-pure-fragrance-19000.jpg",
     "sourceFile": "19k.jpeg"
   },
   {
     "slug": "brown-gold-fragrance-set-23000",
-    "name": "Brown & Gold Fragrance Set",
-    "category": "Gift Set",
+    "name": "Brown Orchid",
+    "category": "Perfumes",
     "price": 23000,
     "image": "/products/brown-gold-fragrance-set-23000.jpg",
     "sourceFile": "23k.jpeg"
   },
   {
     "slug": "signature-black-bottle-fragrance-28000",
-    "name": "Signature Black Bottle Fragrance",
-    "category": "Perfume",
+    "name": "Island",
+    "category": "Perfumes",
     "price": 28000,
     "image": "/products/signature-black-bottle-fragrance-28000.jpg",
     "sourceFile": "28k.jpeg"
   },
   {
     "slug": "five-piece-perfume-gift-set-38000",
-    "name": "Five-Piece Perfume Gift Set",
-    "category": "Gift Set",
+    "name": "Lattafa Gift Set",
+    "category": "Gift Sets",
     "price": 38000,
     "image": "/products/five-piece-perfume-gift-set-38000.jpg",
     "sourceFile": "38k.jpeg"
   },
   {
     "slug": "love-collection-body-mist-2500",
-    "name": "Love Collection Body Mist",
+    "name": "Love Body Mist",
     "category": "Body Mist",
     "price": 2500,
     "image": "/products/love-collection-body-mist-2500.jpg",
@@ -113,72 +113,72 @@
   },
   {
     "slug": "colourful-body-spray-collection-3500",
-    "name": "Colourful Body Spray Collection",
-    "category": "Body Spray",
+    "name": "Riggs for Kids",
+    "category": "Body Sprays",
     "price": 3500,
     "image": "/products/colourful-body-spray-collection-3500.jpg",
     "sourceFile": "3,500.jpeg"
   },
   {
     "slug": "twin-white-body-spray-4000",
-    "name": "Twin White Body Spray",
-    "category": "Body Spray",
+    "name": "Choco Musk Body Spray",
+    "category": "Body Sprays",
     "price": 4000,
     "image": "/products/twin-white-body-spray-4000.jpg",
     "sourceFile": "4,000.jpeg"
   },
   {
     "slug": "vanilla-sky-fragrance-5000",
-    "name": "Vanilla Sky Fragrance",
-    "category": "Perfume",
+    "name": "Vanilla Sky",
+    "category": "Perfumes",
     "price": 5000,
     "image": "/products/vanilla-sky-fragrance-5000.jpg",
     "sourceFile": "5,000.jpeg"
   },
   {
     "slug": "mini-fragrance-display-collection-6000",
-    "name": "Mini Fragrance Display Collection",
-    "category": "Mini Fragrances",
+    "name": "Wave Plum Body Mist",
+    "category": "Body Mist",
     "price": 6000,
     "image": "/products/mini-fragrance-display-collection-6000.jpg",
     "sourceFile": "6,000.jpeg"
   },
   {
     "slug": "pocket-perfume-display-collection-7000",
-    "name": "Pocket Perfume Display Collection",
-    "category": "Pocket Perfumes",
+    "name": "Storm Elixir Body Mist",
+    "category": "Body Mist",
     "price": 7000,
     "image": "/products/pocket-perfume-display-collection-7000.jpg",
     "sourceFile": "7,000.jpeg"
   },
   {
     "slug": "amber-bottle-fragrance-17000",
-    "name": "Amber Bottle Fragrance",
-    "category": "Perfume",
+    "name": "Dubai Chocolate",
+    "category": "Perfumes",
     "price": 17000,
     "image": "/products/amber-bottle-fragrance-17000.jpg",
     "sourceFile": "17,000.jpeg"
   },
   {
     "slug": "dark-glass-bottle-fragrance-duo-19000",
-    "name": "Dark Glass Bottle Fragrance Duo",
-    "category": "Perfume Duo",
+    "name": "Mousuf",
+    "category": "Perfumes",
     "price": 19000,
     "image": "/products/dark-glass-bottle-fragrance-duo-19000.jpg",
     "sourceFile": "19,000.jpeg"
   },
   {
     "slug": "luxury-perfume-gift-box-38000",
-    "name": "Luxury Perfume Gift Box",
-    "category": "Gift Set",
+    "name": "Lattafa Gift Set",
+    "category": "Gift Sets",
     "price": 38000,
     "image": "/products/luxury-perfume-gift-box-38000.jpg",
     "sourceFile": "38,000.jpeg"
   },
   {
     "slug": "premium-perfume-gift-box-38000",
-    "name": "Premium Perfume Gift Box",
-    "category": "Gift Set",
+    "name": "Lattafa Gift Set",
+    "category": "Gift Sets",
     "price": 38000,
     "image": "/products/premium-perfume-gift-box-38000.jpg",
     "sourceFile": "38,000N.jpeg"
