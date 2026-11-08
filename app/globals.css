@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+/* Page colours switch automatically with the visitor's light / dark phone setting */
+:root {
+  --page: #f7efe6;
+  --surface: #ffffff;
+  --ink: #2b1b16;
+  --muted: #7a5f55;
+  --accent: #7a3b2a;
+  --on-accent: #f7efe6;
+  --line: rgba(42, 20, 13, 0.12);
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #1b0f0b;
+    --surface: #2a1812;
+    --ink: #f3e8dc;
+    --muted: #bfa69a;
+    --accent: #c9a15f;
+    --on-accent: #2a140d;
+    --line: rgba(247, 239, 230, 0.14);
+    color-scheme: dark;
+  }
+}
+
+@theme inline {
+  --color-page: var(--page);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-on-accent: var(--on-accent);
+  --color-line: var(--line);
+}
+
+/* Brand colours from Jenni's logo. Change them here and the whole site updates. */
+@theme {
+  --color-brand-900: #2a140d;
+  --color-brand-700: #7a3b2a;
+  --color-rose: #d9b8a6;
+  --color-cream: #f7efe6;
+  --color-gold: #c9a15f;
+
+  --font-sans: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-playfair), ui-serif, Georgia, serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 76px;
+}
+body {
+  background: var(--page);
+  color: var(--ink);
+  font-family: var(--font-sans);
+}
