@@ -29,13 +29,13 @@ export default async function ProductForm({
     product = data as Row;
   }
 
-  const input = "mt-1 w-full rounded-lg border border-brand-900/20 px-3 py-2";
+  const input = "mt-1 w-full rounded-lg border border-line px-3 py-2";
   return (
     <>
-      <Link href="/admin" className="text-sm text-brand-500">&larr; Back to products</Link>
-      <form action={saveProduct} className="mt-4 flex max-w-lg flex-col gap-4 rounded-2xl bg-white p-6 shadow-sm ring-1 ring-brand-900/10">
+      <Link href="/admin" className="text-sm text-muted">&larr; Back to products</Link>
+      <form action={saveProduct} className="mt-4 flex max-w-lg flex-col gap-4 rounded-2xl bg-surface p-6 shadow-sm ring-1 ring-line">
         <h1 className="font-serif text-2xl">{product ? "Edit product" : "Add product"}</h1>
-        {error && <p className="rounded-lg bg-red-50 px-3 py-2 text-sm text-red-700">{error}</p>}
+        {error && <p className="rounded-lg bg-red-50 px-3 py-2 text-sm text-red-400">{error}</p>}
         <input type="hidden" name="id" value={product?.id ?? ""} />
         <label className="text-sm">Name<input name="name" required defaultValue={product?.name} className={input} /></label>
         <label className="text-sm">
